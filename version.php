@@ -23,8 +23,8 @@
  */
 
 
-$plugin->version  = 2020122100;
+$plugin->version  = 2024022200;
 $plugin->requires = 2018120300;
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = "1.3.0";
+$plugin->release = "2.3.1";
 $plugin->component = 'auth_joomdle';
